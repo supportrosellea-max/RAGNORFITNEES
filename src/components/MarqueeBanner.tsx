@@ -1,0 +1,1 @@
+export default function MarqueeBanner(){return <section className="ticker" aria-label="Fitness values"><div>STRENGTH <b>✳</b> ENDURANCE <b>✳</b> DISCIPLINE <b>✳</b> COMMUNITY <b>✳</b> PROGRESS <b>✳</b> STRENGTH <b>✳</b> ENDURANCE <b>✳</b> DISCIPLINE <b>✳</b></div></section>}
