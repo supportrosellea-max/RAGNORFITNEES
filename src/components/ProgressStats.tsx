@@ -1,0 +1,3 @@
+import { CalendarCheck, Dumbbell, TrendingUp } from "lucide-react";
+const points=[{icon:CalendarCheck,title:"Consistency",text:"Build a routine you can keep."},{icon:Dumbbell,title:"Strength",text:"Track your own training progress."},{icon:TrendingUp,title:"Personal growth",text:"Celebrate meaningful milestones."}];
+export default function ProgressStats(){return <section className="progress-strip" id="progress">{points.map(p=><div key={p.title}><p.icon/><span><b>{p.title}</b><small>{p.text}</small></span></div>)}</section>}
